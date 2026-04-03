@@ -1,0 +1,29 @@
+{
+  "model": "claude-sonnet-4-6",
+  "max_iterations": 5,
+  "pass_threshold": 7,
+  "cli_command": "claude",
+  "cli_flags": [
+    "--print",
+    "--output-format", "json",
+    "--bare",
+    "--no-session-persistence"
+  ],
+  "cli_timeout": 600,
+  "max_budget_usd": null,
+  "sensors": {
+    "ruff": { "enabled": true, "cmd": ["ruff", "check", "--output-format", "json"] },
+    "pyright": { "enabled": true, "cmd": ["pyright", "--outputjson"] }
+  },
+  "evaluation": {
+    "core_criteria": ["completeness", "accuracy", "actionability"],
+    "conditional_criteria": ["production_readiness", "security"],
+    "conditional_trigger": "implementation_recommendations_present",
+    "scale": { "min": 1, "max": 10 }
+  },
+  "state_dir": ".state",
+  "output_dir": "output",
+  "specs_dir": "specs",
+  "prompts_dir": "prompts",
+  "log_level": "INFO"
+}
