@@ -1,0 +1,11 @@
+.state/
+output/
+__pycache__/
+*.pyc
+.ruff_cache/
+.pyright/
+
+__pycache__/
+*.pyc
+.state/
+output/
