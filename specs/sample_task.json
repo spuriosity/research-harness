@@ -1,0 +1,36 @@
+{
+  "id": "sample-001",
+  "title": "Evaluate message queue architectures for event-driven microservices",
+  "description": "Research and compare message queue technologies for a new event-driven microservices platform handling ~10k events/sec.",
+  "features": [
+    {
+      "id": "feat-001",
+      "description": "Compare at least 3 message queue technologies (e.g. Kafka, RabbitMQ, NATS)",
+      "acceptance": "Each technology has a dedicated section with pros, cons, and fit assessment",
+      "status": "failing"
+    },
+    {
+      "id": "feat-002",
+      "description": "Evaluate ordering guarantees and exactly-once delivery semantics",
+      "acceptance": "Clear explanation of each technology's delivery guarantees with tradeoffs",
+      "status": "failing"
+    },
+    {
+      "id": "feat-003",
+      "description": "Assess operational complexity and monitoring capabilities",
+      "acceptance": "Concrete comparison of deployment, scaling, and observability for each option",
+      "status": "failing"
+    },
+    {
+      "id": "feat-004",
+      "description": "Provide a recommendation with implementation roadmap",
+      "acceptance": "Recommendation includes phased rollout plan, estimated timeline, and rollback strategy",
+      "status": "failing"
+    }
+  ],
+  "constraints": [
+    "Must support Python and TypeScript client libraries",
+    "Must run on Kubernetes",
+    "Budget: no managed service over $500/month at the stated throughput"
+  ]
+}
